@@ -1,0 +1,22 @@
+{
+  "name": "bilibili-watch-together",
+  "version": "1.1.0",
+  "private": true,
+  "description": "P2P synchronized playback extension for Bilibili",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "test": "node --test",
+    "check": "node scripts/check-project.js",
+    "verify": "npm run check && npm test",
+    "build": "node scripts/build-extension.js",
+    "benchmark": "node scripts/benchmark-server.js --output docs/benchmark-results.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "哔哩一起看",
+  "version": "1.1.0",
+  "minimum_chrome_version": "116",
+  "description": "通过邀请码与好友 P2P 同步 Bilibili 播放进度",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://signalwatchtogether.xyz/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.bilibili.com/*"],
+      "js": ["shared/sync-engine.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "哔哩一起看",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  }
+}

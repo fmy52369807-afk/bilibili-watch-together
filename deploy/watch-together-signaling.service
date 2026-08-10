@@ -1,0 +1,36 @@
+[Unit]
+Description=Watch Together signaling server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=watch-together
+Group=watch-together
+WorkingDirectory=/opt/watch-together-signaling
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=8787
+Environment=TRUST_PROXY=1
+EnvironmentFile=-/etc/watch-together-signaling.env
+ExecStart=/usr/bin/npm start
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictRealtime=true
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target

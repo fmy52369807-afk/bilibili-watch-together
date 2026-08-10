@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-08-10T13:37:30.192Z",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32",
+    "arch": "x64",
+    "cpuCount": 20,
+    "cpuModel": "12th Gen Intel(R) Core(TM) i9-12900H",
+    "rssBeforeBytes": 55554048,
+    "rssAfterBytes": 82907136,
+    "rssDeltaBytes": 27353088
+  },
+  "scope": "localhost loopback signaling control plane; excludes public network, WebRTC ICE, TURN and DataChannel media sync",
+  "health": {
+    "samples": 500,
+    "failures": 0,
+    "p50Ms": 0.331,
+    "p95Ms": 0.786,
+    "minMs": 0.215,
+    "maxMs": 26.811
+  },
+  "roomLifecycle": {
+    "samples": 100,
+    "failures": 0,
+    "p50Ms": 1.24,
+    "p95Ms": 2.005,
+    "minMs": 1.086,
+    "maxMs": 7.381
+  },
+  "signalRelay": {
+    "samples": 500,
+    "failures": 0,
+    "p50Ms": 0.04,
+    "p95Ms": 0.088,
+    "minMs": 0.036,
+    "maxMs": 0.552
+  }
+}
