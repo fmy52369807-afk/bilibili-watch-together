@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node server/server.js",
     "dev": "node --watch server/server.js",
-    "test": "node --test",
+    "test": "node --test test/server.test.js test/sync-engine.test.js test/reconnect-policy.test.js",
     "check": "node scripts/check-project.js",
     "verify": "npm run check && npm test",
     "build": "node scripts/build-extension.js",
